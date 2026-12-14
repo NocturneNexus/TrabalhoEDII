@@ -1,0 +1,18 @@
+Analise com N = 1000 registros, M = 3 execucoes
+Taxa de compressao = 100 * (1 - comprimido/original)
+
+Execucao 1 (original: 1352874 bytes)
+  Huffman: comprimido = 763183 bytes, taxa = 43.59%, tempo = 0.14 s
+  LZW: comprimido = 545260 bytes, taxa = 59.70%, tempo = 0.31 s
+
+Execucao 2 (original: 1406044 bytes)
+  Huffman: comprimido = 791634 bytes, taxa = 43.70%, tempo = 0.14 s
+  LZW: comprimido = 571388 bytes, taxa = 59.36%, tempo = 0.32 s
+
+Execucao 3 (original: 1427173 bytes)
+  Huffman: comprimido = 804237 bytes, taxa = 43.65%, tempo = 0.15 s
+  LZW: comprimido = 575426 bytes, taxa = 59.68%, tempo = 0.32 s
+
+MEDIAS (3 execucoes)
+  Huffman: taxa media = 43.64%, tempo medio de compressao = 0.14 s
+  LZW: taxa media = 59.58%, tempo medio de compressao = 0.32 s

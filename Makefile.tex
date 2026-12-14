@@ -1,0 +1,11 @@
+CXX = g++
+CXXFLAGS = -std=c++11 -O2 -Wall
+
+programa: main.o compressao.o huffman.o lzw.o dados.o
+	$(CXX) $(CXXFLAGS) -o programa main.o compressao.o huffman.o lzw.o dados.o
+
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $<
+
+clean:
+	rm -f *.o programa

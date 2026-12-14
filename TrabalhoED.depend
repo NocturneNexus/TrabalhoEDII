@@ -1,0 +1,58 @@
+# depslib dependency file v1.0
+1797176071 source:y:\trabalhoed\main.cpp
+	"compressao.h"
+	"dados.h"
+	<chrono>
+	<cstdlib>
+	<fstream>
+	<iomanip>
+	<iostream>
+	<vector>
+
+1797272039 y:\trabalhoed\include\compressao.h
+	<string>
+
+1797272041 y:\trabalhoed\include\dados.h
+	<string>
+	<vector>
+
+1797272041 source:y:\trabalhoed\src\dados.cpp
+	"dados.h"
+	<fstream>
+	<iterator>
+	<numeric>
+	<random>
+
+1797272040 source:y:\trabalhoed\src\lzw.cpp
+	"lzw.h"
+	"util.h"
+	<unordered_map>
+	<vector>
+
+1797272040 y:\trabalhoed\include\lzw.h
+	<string>
+
+1797272041 y:\trabalhoed\include\util.h
+	<string>
+	<cstdint>
+
+1797272040 source:y:\trabalhoed\src\huffman.cpp
+	"huffman.h"
+	"util.h"
+	<queue>
+	<vector>
+
+1797272040 y:\trabalhoed\include\huffman.h
+	<string>
+
+1797176689 source:y:\trabalhoed\src\util.cpp
+	"Util.h"
+
+1797272039 source:y:\trabalhoed\src\compressao.cpp
+	"compressao.h"
+	"huffman.h"
+	"lzw.h"
+	<fstream>
+	<iostream>
+	<iterator>
+
